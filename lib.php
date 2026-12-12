@@ -15,7 +15,7 @@
 // along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
 
 /**
- * Classic theme callbacks.
+ * offcourse theme callbacks.
  *
  * @package    theme_offcourse
  * @copyright  2018 Bas Brands
@@ -39,14 +39,14 @@ function theme_offcourse_get_main_scss_content($theme) {
     $fs = get_file_storage();
 
     $context = context_system::instance();
-    $scss .= file_get_contents($CFG->dirroot . '/theme/classic/scss/classic/pre.scss');
+    $scss .= file_get_contents($CFG->dirroot . '/theme/offcourse/scss/offcourse/pre.scss');
     if ($filename && ($presetfile = $fs->get_file($context->id, 'theme_offcourse', 'preset', 0, '/', $filename))) {
         $scss .= $presetfile->get_content();
     } else {
         // Safety fallback - maybe new installs etc.
-        $scss .= file_get_contents($CFG->dirroot . '/theme/classic/scss/preset/default.scss');
+        $scss .= file_get_contents($CFG->dirroot . '/theme/offcourse/scss/preset/default.scss');
     }
-    $scss .= file_get_contents($CFG->dirroot . '/theme/classic/scss/classic/post.scss');
+    $scss .= file_get_contents($CFG->dirroot . '/theme/offcourse/scss/offcourse/post.scss');
 
     return $scss;
 }
@@ -103,7 +103,7 @@ function theme_offcourse_get_extra_scss($theme) {
     if (!empty($imageurl)) {
         $content .= '$imageurl: "' . $imageurl . '";';
         $content .= file_get_contents($CFG->dirroot .
-            '/theme/classic/scss/classic/body-background.scss');
+            '/theme/offcourse/scss/offcourse/body-background.scss');
     }
 
     // Sets the login background image.
@@ -141,10 +141,10 @@ function theme_offcourse_get_extra_scss($theme) {
 
     if (!empty($theme->settings->navbardark)) {
         $content .= file_get_contents($CFG->dirroot .
-            '/theme/classic/scss/classic/navbar-dark.scss');
+            '/theme/offcourse/scss/offcourse/navbar-dark.scss');
     } else {
         $content .= file_get_contents($CFG->dirroot .
-            '/theme/classic/scss/classic/navbar-light.scss');
+            '/theme/offcourse/scss/offcourse/navbar-light.scss');
     }
     if (!empty($theme->settings->scss)) {
         $content .= $theme->settings->scss;
@@ -159,7 +159,7 @@ function theme_offcourse_get_extra_scss($theme) {
  */
 function theme_offcourse_get_precompiled_css() {
     global $CFG;
-    return file_get_contents($CFG->dirroot . '/theme/classic/style/moodle.css');
+    return file_get_contents($CFG->dirroot . '/theme/offcourse/style/moodle.css');
 }
 
 /**
@@ -176,7 +176,7 @@ function theme_offcourse_get_precompiled_css() {
  */
 function theme_offcourse_pluginfile($course, $cm, $context, $filearea, $args, $forcedownload, array $options = array()) {
     if ($context->contextlevel == CONTEXT_SYSTEM && ($filearea === 'backgroundimage' || $filearea === 'loginbackgroundimage')) {
-        $theme = theme_config::load('classic');
+        $theme = theme_config::load('offcourse');
         // By default, theme files must be cache-able by both browsers and proxies.
         if (!array_key_exists('cacheability', $options)) {
             $options['cacheability'] = 'public';

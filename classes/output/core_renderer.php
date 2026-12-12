@@ -30,7 +30,7 @@ defined('MOODLE_INTERNAL') || die;
  * Renderers to align Moodle's HTML with that expected by Bootstrap
  *
  * Note: This class is required to avoid inheriting Boost's core_renderer,
- *       which removes the edit button required by Classic.
+ *       which removes the edit button required by offcourse.
  *
  * @package    theme_offcourse
  * @copyright  2018 Bas Brands

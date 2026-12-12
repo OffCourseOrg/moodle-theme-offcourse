@@ -1,5 +1,5 @@
 @core @core_course @theme_offcourse
-Feature: Role assignments can be made at the category level in classic
+Feature: Role assignments can be made at the category level in offcourse
   In order to grant a user different capabilities
   As a user
   I can assign roles in categories

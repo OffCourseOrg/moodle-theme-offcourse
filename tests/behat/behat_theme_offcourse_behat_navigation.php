@@ -15,7 +15,7 @@
 // along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
 
 /**
- * Navigation step definition overrides for the Classic theme.
+ * Navigation step definition overrides for the offcourse theme.
  *
  * @package    theme_offcourse
  * @category   test
@@ -32,7 +32,7 @@ use Behat\Mink\Exception\ElementNotFoundException as ElementNotFoundException;
 use Behat\Mink\Exception\DriverException as DriverException;
 
 /**
- * Step definitions and overrides to navigate through the navigation tree nodes in the Classic theme.
+ * Step definitions and overrides to navigate through the navigation tree nodes in the offcourse theme.
  *
  * @package    theme_offcourse
  * @category   test
@@ -433,14 +433,14 @@ class behat_theme_offcourse_behat_navigation extends behat_navigation {
     #[\Override]
     public function menu_item_should_be_active(string $navigationmenuitem): void {
         throw new DriverException(
-            'The Classic theme does not implement navigation in a way that allows this step to be used.',
+            'The offcourse theme does not implement navigation in a way that allows this step to be used.',
         );
     }
 
     #[\Override]
     public function menu_item_should_not_be_active(string $navigationmenuitem): void {
         throw new DriverException(
-            'The Classic theme does not implement the navigation in a way that allows this step to be used.',
+            'The offcourse theme does not implement the navigation in a way that allows this step to be used.',
         );
     }
 }

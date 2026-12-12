@@ -15,7 +15,7 @@
 // along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
 
 /**
- * Classic theme.
+ * offcourse theme.
  *
  * @package    theme_offcourse
  * @copyright  2018 Bas Brands

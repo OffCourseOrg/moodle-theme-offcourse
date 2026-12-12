@@ -1,5 +1,5 @@
 @javascript @theme_offcourse
-Feature: Welcome message on classic
+Feature: Welcome message on offcourse
   To be welcome in moodle
   As a User
   I need to see a welcome message on the first page

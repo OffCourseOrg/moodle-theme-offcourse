@@ -27,7 +27,7 @@ namespace theme_offcourse\privacy;
 defined('MOODLE_INTERNAL') || die();
 
 /**
- * The classic theme does not store any data.
+ * The offcourse theme does not store any data.
  *
  * @copyright 2018 Bas Brands
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later

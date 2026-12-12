@@ -15,7 +15,7 @@
 // along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
 
 /**
- * A one column layout for the classic theme.
+ * A one column layout for the offcourse theme.
  *
  * @package   theme_offcourse
  * @copyright 2018 Bas Brands

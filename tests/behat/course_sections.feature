@@ -1,6 +1,6 @@
 @theme_offcourse
-Feature: Select course sections using classic theme
-  In order to view course sections when using the classic theme
+Feature: Select course sections using offcourse theme
+  In order to view course sections when using the offcourse theme
   As a teacher
   I need to select the section from the section selector
 
@@ -16,7 +16,7 @@ Feature: Select course sections using classic theme
       | C1     | assign   | Assignment 2 | assign2  | 2       |
 
   @javascript
-  Scenario: Use the course section selector in classic theme
+  Scenario: Use the course section selector in offcourse theme
     Given I am on the "C1" "Course" page logged in as "admin"
     And I turn editing mode on
     When I choose the "View" item in the "Edit" action menu of the "Section 1" "section"

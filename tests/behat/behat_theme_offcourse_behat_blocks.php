@@ -16,7 +16,7 @@ use Behat\Gherkin\Node\TableNode;
 // along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
 
 /**
- * Step definitions related to blocks overrides for the Classic theme.
+ * Step definitions related to blocks overrides for the offcourse theme.
  *
  * @package    theme_offcourse
  * @category   test
@@ -29,7 +29,7 @@ use Behat\Gherkin\Node\TableNode;
 require_once(__DIR__ . '/../../../../blocks/tests/behat/behat_blocks.php');
 
 /**
- * Blocks management step definitions for the Classic theme.
+ * Blocks management step definitions for the offcourse theme.
  *
  * @package    theme_offcourse
  * @category   test

@@ -15,7 +15,7 @@
 // along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
 
 /**
- * Classic theme settings file.
+ * offcourse theme settings file.
  *
  * @package    theme_offcourse
  * @copyright  2018 Bas Brands
@@ -25,7 +25,7 @@ defined('MOODLE_INTERNAL') || die;
 
 if ($ADMIN->fulltree) {
 
-    $settings = new theme_boost_admin_settingspage_tabs('themesettingclassic', get_string('configtitle', 'theme_offcourse'));
+    $settings = new theme_boost_admin_settingspage_tabs('themesettingoffcourse', get_string('configtitle', 'theme_offcourse'));
     $page = new admin_settingpage('theme_offcourse_general', get_string('generalsettings', 'theme_boost'));
 
     $name = 'theme_offcourse/navbardark';
@@ -59,7 +59,7 @@ if ($ADMIN->fulltree) {
     $choices['default.scss'] = 'default.scss';
     $choices['plain.scss'] = 'plain.scss';
 
-    $setting = new admin_setting_configthemepreset($name, $title, $description, $default, $choices, 'classic');
+    $setting = new admin_setting_configthemepreset($name, $title, $description, $default, $choices, 'offcourse');
     $setting->set_updatedcallback('theme_reset_all_caches');
     $page->add($setting);
 

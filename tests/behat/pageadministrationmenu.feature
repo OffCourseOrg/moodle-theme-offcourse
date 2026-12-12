@@ -1,6 +1,6 @@
 @javascript @theme_offcourse
 Feature: Page administration menu
-  To navigate in classic theme I need to use the page administration menu
+  To navigate in offcourse theme I need to use the page administration menu
 
   Background:
     Given the following "courses" exist:

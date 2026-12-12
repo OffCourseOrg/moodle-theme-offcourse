@@ -2147,7 +2147,7 @@
  * Copyright 2024 Fonticons, Inc.
  */
 :root, :host {
-  --fa-style-family-classic: "Font Awesome 6 Free";
+  --fa-style-family-offcourse: "Font Awesome 6 Free";
   --fa-font-regular: normal 400 1em/1 "Font Awesome 6 Free";
 }
 
@@ -2169,7 +2169,7 @@
  * Copyright 2024 Fonticons, Inc.
  */
 :root, :host {
-  --fa-style-family-classic: "Font Awesome 6 Free";
+  --fa-style-family-offcourse: "Font Awesome 6 Free";
   --fa-font-solid: normal 900 1em/1 "Font Awesome 6 Free";
 }
 
@@ -5040,7 +5040,7 @@
   content: var(--fa);
 }
 
-.fa-classic,
+.fa-offcourse,
 .fas,
 .fa-solid,
 .far,

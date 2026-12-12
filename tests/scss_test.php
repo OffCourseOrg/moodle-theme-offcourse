@@ -26,7 +26,7 @@ namespace theme_offcourse;
  */
 final class scss_test extends \advanced_testcase {
     /**
-     * Test that classic can be compiled using SassC (the defacto implemention).
+     * Test that offcourse can be compiled using SassC (the defacto implemention).
      */
     public function test_scss_compilation_with_sassc(): void {
         if (!defined('PHPUNIT_PATH_TO_SASSC')) {
@@ -37,7 +37,7 @@ final class scss_test extends \advanced_testcase {
         set_config('pathtosassc', PHPUNIT_PATH_TO_SASSC);
 
         $this->assertNotEmpty(
-            \theme_config::load('classic')->get_css_content_debug('scss', null, null)
+            \theme_config::load('offcourse')->get_css_content_debug('scss', null, null)
         );
     }
 }

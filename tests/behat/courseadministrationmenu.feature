@@ -1,6 +1,6 @@
 @javascript @theme_offcourse
 Feature: Course administration menu
-  To navigate in classic theme teachers need to use the course administration menu
+  To navigate in offcourse theme teachers need to use the course administration menu
 
   Background:
     Given the following "courses" exist:

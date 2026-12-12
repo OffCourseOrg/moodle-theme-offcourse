@@ -19,7 +19,7 @@
 require_once(__DIR__ . '/../../../../grade/grading/tests/behat/behat_grading.php');
 
 /**
- * Step definitions related to blocks overrides for the Classic theme.
+ * Step definitions related to blocks overrides for the offcourse theme.
  *
  * @package    theme_offcourse
  * @category   test

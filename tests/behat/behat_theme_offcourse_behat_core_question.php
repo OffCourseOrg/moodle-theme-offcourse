@@ -20,7 +20,7 @@ require_once(__DIR__ . '/../../../../question/tests/behat/behat_core_question.ph
 use Behat\Gherkin\Node\TableNode as TableNode;
 
 /**
- * Step definitions related to blocks overrides for the Classic theme.
+ * Step definitions related to blocks overrides for the offcourse theme.
  *
  * @package    theme_offcourse
  * @category   test

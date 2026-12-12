@@ -27,16 +27,16 @@ defined('MOODLE_INTERNAL') || die();
 
 // Raw SCSS setting.
 $string['aigeneratedimage'] = 'AI-generated image';
-$string['choosereadme'] = 'Classic is a highly-customisable theme, based on Boost, with an alternative navigation layout. This theme is intended to be used directly, or as a parent theme when creating or updating custom themes to utilise Bootstrap 4.';
-$string['configtitle'] = 'Classic';
+$string['choosereadme'] = 'offcourse is a highly-customisable theme, based on Boost, with an alternative navigation layout. This theme is intended to be used directly, or as a parent theme when creating or updating custom themes to utilise Bootstrap 4.';
+$string['configtitle'] = 'offcourse';
 $string['navbardark'] = 'Use a dark style navbar';
 $string['navbardarkdesc'] = 'Swaps text and background colours for the navbar at the top of the page between dark and light.';
-$string['pluginname'] = 'Classic';
+$string['pluginname'] = 'offcourse';
 $string['presetfiles'] = 'Additional theme preset files';
 $string['presetfiles_desc'] = 'Preset files can be used to dramatically alter the appearance of a theme.';
 $string['preset'] = 'Theme preset';
 $string['preset_desc'] = 'Pick a preset to broadly change the look of the theme.';
-$string['privacy:metadata'] = 'The Classic theme does not store any personal data.';
+$string['privacy:metadata'] = 'The offcourse theme does not store any personal data.';
 $string['region-side-post'] = 'Right';
 $string['region-side-pre'] = 'Left';
 $string['sitetitle'] = 'Site title';

@@ -15,7 +15,7 @@
 // along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
 
 /**
- * classic config.
+ * offcourse config.
  *
  * @package   theme_offcourse
  * @copyright 2018 Bas Brands
@@ -25,7 +25,7 @@
 // This line protects the file from being accessed by a URL directly.
 defined('MOODLE_INTERNAL') || die();
 
-$THEME->name = 'classic';
+$THEME->name = 'offcourse';
 
 $THEME->sheets = [];
 
