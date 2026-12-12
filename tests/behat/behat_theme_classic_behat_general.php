@@ -21,12 +21,12 @@ require_once(__DIR__ . '/../../../../lib/tests/behat/behat_general.php');
 /**
  * Behat grade related step definition overrides for the Classic theme.
  *
- * @package    theme_classic
+ * @package    theme_offcourse
  * @category   test
  * @copyright  2021 Andrew Lyons <andrew@nicols.co.uk>
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
-class behat_theme_classic_behat_general extends behat_general {
+class behat_theme_offcourse_behat_general extends behat_general {
     /**
      * Check whether edit mode is available on the current page.
      *

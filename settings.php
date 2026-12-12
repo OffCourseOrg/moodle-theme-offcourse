@@ -17,7 +17,7 @@
 /**
  * Classic theme settings file.
  *
- * @package    theme_classic
+ * @package    theme_offcourse
  * @copyright  2018 Bas Brands
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
@@ -25,30 +25,30 @@ defined('MOODLE_INTERNAL') || die;
 
 if ($ADMIN->fulltree) {
 
-    $settings = new theme_boost_admin_settingspage_tabs('themesettingclassic', get_string('configtitle', 'theme_classic'));
-    $page = new admin_settingpage('theme_classic_general', get_string('generalsettings', 'theme_boost'));
+    $settings = new theme_boost_admin_settingspage_tabs('themesettingclassic', get_string('configtitle', 'theme_offcourse'));
+    $page = new admin_settingpage('theme_offcourse_general', get_string('generalsettings', 'theme_boost'));
 
-    $name = 'theme_classic/navbardark';
-    $title = get_string('navbardark', 'theme_classic');
-    $description = get_string('navbardarkdesc', 'theme_classic');
+    $name = 'theme_offcourse/navbardark';
+    $title = get_string('navbardark', 'theme_offcourse');
+    $description = get_string('navbardarkdesc', 'theme_offcourse');
     $setting = new admin_setting_configcheckbox($name, $title, $description, 0);
     $setting->set_updatedcallback('theme_reset_all_caches');
     $page->add($setting);
 
     // Unaddable blocks.
-    $setting = new admin_setting_configtext('theme_classic/unaddableblocks',
+    $setting = new admin_setting_configtext('theme_offcourse/unaddableblocks',
         get_string('unaddableblocks', 'theme_boost'), get_string('unaddableblocks_desc', 'theme_boost'), '', PARAM_TEXT);
     $page->add($setting);
 
     // Preset.
-    $name = 'theme_classic/preset';
-    $title = get_string('preset', 'theme_classic');
-    $description = get_string('preset_desc', 'theme_classic');
+    $name = 'theme_offcourse/preset';
+    $title = get_string('preset', 'theme_offcourse');
+    $description = get_string('preset_desc', 'theme_offcourse');
     $default = 'default.scss';
 
     $context = context_system::instance();
     $fs = get_file_storage();
-    $files = $fs->get_area_files($context->id, 'theme_classic', 'preset', 0, 'itemid, filepath, filename', false);
+    $files = $fs->get_area_files($context->id, 'theme_offcourse', 'preset', 0, 'itemid, filepath, filename', false);
 
     $choices = [];
     foreach ($files as $file) {
@@ -64,23 +64,23 @@ if ($ADMIN->fulltree) {
     $page->add($setting);
 
     // Preset files setting.
-    $name = 'theme_classic/presetfiles';
-    $title = get_string('presetfiles', 'theme_classic');
-    $description = get_string('presetfiles_desc', 'theme_classic');
+    $name = 'theme_offcourse/presetfiles';
+    $title = get_string('presetfiles', 'theme_offcourse');
+    $description = get_string('presetfiles_desc', 'theme_offcourse');
 
     $setting = new admin_setting_configstoredfile($name, $title, $description, 'preset', 0,
         array('maxfiles' => 20, 'accepted_types' => array('.scss')));
     $page->add($setting);
 
     // Background image setting.
-    $name = 'theme_classic/backgroundimage';
+    $name = 'theme_offcourse/backgroundimage';
     $title = get_string('backgroundimage', 'theme_boost');
     $description = get_string('backgroundimage_desc', 'theme_boost');
     $setting = new admin_setting_configstoredfile($name, $title, $description, 'backgroundimage');
     $setting->set_updatedcallback('theme_reset_all_caches');
     $page->add($setting);
 
-    $name = 'theme_classic/loginbackgroundimage';
+    $name = 'theme_offcourse/loginbackgroundimage';
     $title = get_string('loginbackgroundimage', 'theme_boost');
     $description = get_string('loginbackgroundimage_desc', 'theme_boost');
     $setting = new admin_setting_configstoredfile($name, $title, $description, 'loginbackgroundimage');
@@ -89,7 +89,7 @@ if ($ADMIN->fulltree) {
 
     // Variable $body-color.
     // We use an empty default value because the default colour should come from the preset.
-    $name = 'theme_classic/brandcolor';
+    $name = 'theme_offcourse/brandcolor';
     $title = get_string('brandcolor', 'theme_boost');
     $description = get_string('brandcolor_desc', 'theme_boost');
     $setting = new admin_setting_configcolourpicker($name, $title, $description, '');
@@ -100,16 +100,16 @@ if ($ADMIN->fulltree) {
     $settings->add($page);
 
     // Advanced settings.
-    $page = new admin_settingpage('theme_classic_advanced', get_string('advancedsettings', 'theme_boost'));
+    $page = new admin_settingpage('theme_offcourse_advanced', get_string('advancedsettings', 'theme_boost'));
 
     // Raw SCSS to include before the content.
-    $setting = new admin_setting_scsscode('theme_classic/scsspre',
+    $setting = new admin_setting_scsscode('theme_offcourse/scsspre',
         get_string('rawscsspre', 'theme_boost'), get_string('rawscsspre_desc', 'theme_boost'), '', PARAM_RAW);
     $setting->set_updatedcallback('theme_reset_all_caches');
     $page->add($setting);
 
     // Raw SCSS to include after the content.
-    $setting = new admin_setting_scsscode('theme_classic/scss', get_string('rawscss', 'theme_boost'),
+    $setting = new admin_setting_scsscode('theme_offcourse/scss', get_string('rawscss', 'theme_boost'),
         get_string('rawscss_desc', 'theme_boost'), '', PARAM_RAW);
     $setting->set_updatedcallback('theme_reset_all_caches');
     $page->add($setting);

@@ -17,7 +17,7 @@
 /**
  * Behat course-related step definition overrides for the Classic theme.
  *
- * @package    theme_classic
+ * @package    theme_offcourse
  * @category   test
  * @copyright  2019 Michael Hawkins
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
@@ -30,12 +30,12 @@ require_once(__DIR__ . '/../../../../course/tests/behat/behat_course.php');
 /**
  * Course-related step definition overrides for the Classic theme.
  *
- * @package    theme_classic
+ * @package    theme_offcourse
  * @category   test
  * @copyright  2019 Michael Hawkins
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
-class behat_theme_classic_behat_course extends behat_course {
+class behat_theme_offcourse_behat_course extends behat_course {
 
     /**
      * Go to the course participants.

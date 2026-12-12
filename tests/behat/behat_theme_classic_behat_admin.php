@@ -17,7 +17,7 @@
 /**
  * Step definitions related to administration overrides for the Classic theme.
  *
- * @package    theme_classic
+ * @package    theme_offcourse
  * @category   test
  * @copyright  2019 Michael Hawkins
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
@@ -34,12 +34,12 @@ use Behat\Gherkin\Node\TableNode as TableNode,
 /**
  * Site administration level steps definitions overrides for the Classic theme.
  *
- * @package    theme_classic
+ * @package    theme_offcourse
  * @category   test
  * @copyright  2019 Michael Hawkins
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
-class behat_theme_classic_behat_admin extends behat_admin {
+class behat_theme_offcourse_behat_admin extends behat_admin {
 
     /**
      * Sets the specified site settings. A table with | Setting label | value | is expected.

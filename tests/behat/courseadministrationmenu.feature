@@ -1,4 +1,4 @@
-@javascript @theme_classic
+@javascript @theme_offcourse
 Feature: Course administration menu
   To navigate in classic theme teachers need to use the course administration menu
 

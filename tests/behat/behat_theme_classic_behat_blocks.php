@@ -18,7 +18,7 @@ use Behat\Gherkin\Node\TableNode;
 /**
  * Step definitions related to blocks overrides for the Classic theme.
  *
- * @package    theme_classic
+ * @package    theme_offcourse
  * @category   test
  * @copyright  2019 Michael Hawkins
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
@@ -31,12 +31,12 @@ require_once(__DIR__ . '/../../../../blocks/tests/behat/behat_blocks.php');
 /**
  * Blocks management step definitions for the Classic theme.
  *
- * @package    theme_classic
+ * @package    theme_offcourse
  * @category   test
  * @copyright  2019 Michael Hawkins
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
-class behat_theme_classic_behat_blocks extends behat_blocks {
+class behat_theme_offcourse_behat_blocks extends behat_blocks {
 
     /**
      * Adds the selected block. Editing mode must be previously enabled.

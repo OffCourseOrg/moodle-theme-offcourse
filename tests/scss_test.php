@@ -14,12 +14,12 @@
 // You should have received a copy of the GNU General Public License
 // along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
 
-namespace theme_classic;
+namespace theme_offcourse;
 
 /**
  * Unit tests for scss compilation.
  *
- * @package   theme_classic
+ * @package   theme_offcourse
  * @category  test
  * @copyright 2019 Michael Hawkins
  * @license   http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later

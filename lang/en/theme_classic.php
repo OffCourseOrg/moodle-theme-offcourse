@@ -17,7 +17,7 @@
 /**
  * Language file.
  *
- * @package   theme_classic
+ * @package   theme_offcourse
  * @copyright 2018 Bas Brands
  * @license   http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */

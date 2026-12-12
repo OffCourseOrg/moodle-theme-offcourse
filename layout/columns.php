@@ -17,7 +17,7 @@
 /**
  * The columns layout for the classic theme.
  *
- * @package   theme_classic
+ * @package   theme_offcourse
  * @copyright 2018 Bas Brands
  * @license   http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
@@ -46,5 +46,5 @@ $templatecontext = [
     'headercontent' => $headercontent,
 ];
 
-echo $OUTPUT->render_from_template('theme_classic/columns', $templatecontext);
+echo $OUTPUT->render_from_template('theme_offcourse/columns', $templatecontext);
 

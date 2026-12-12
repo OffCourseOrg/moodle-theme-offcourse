@@ -1,0 +1,1 @@
+ENSURE LOCAL FOLDER IS RENAMED TO moodle-theme_offcourse

@@ -17,12 +17,12 @@
 /**
  * Renderers to align Moodle's HTML with that expected by Bootstrap
  *
- * @package    theme_classic
+ * @package    theme_offcourse
  * @copyright  2018 Bas Brands
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
-namespace theme_classic\output;
+namespace theme_offcourse\output;
 
 defined('MOODLE_INTERNAL') || die;
 
@@ -32,7 +32,7 @@ defined('MOODLE_INTERNAL') || die;
  * Note: This class is required to avoid inheriting Boost's core_renderer,
  *       which removes the edit button required by Classic.
  *
- * @package    theme_classic
+ * @package    theme_offcourse
  * @copyright  2018 Bas Brands
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */

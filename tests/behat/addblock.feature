@@ -1,4 +1,4 @@
-@javascript @theme_classic
+@javascript @theme_offcourse
 Feature: Add a block using classic theme
   In order to check the blocks to display in the Add a block list for a them
   As an administrator
@@ -19,7 +19,7 @@ Feature: Add a block using classic theme
 
   Scenario: Admins can change unaddable blocks using the unaddableblocks setting for classic
     Given the following config values are set as admin:
-      | unaddableblocks | online_users,private_files,settings | theme_classic|
+      | unaddableblocks | online_users,private_files,settings | theme_offcourse|
     And I am on "Course 1" course homepage with editing mode on
     When I click on "Add a block" "select"
     Then I should not see "Online users"

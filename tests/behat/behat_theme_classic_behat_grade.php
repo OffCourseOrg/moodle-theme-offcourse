@@ -17,7 +17,7 @@
 /**
  * Behat grade related step definition overrides for the Classic theme.
  *
- * @package    theme_classic
+ * @package    theme_offcourse
  * @category   test
  * @copyright  2019 Michael Hawkins
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
@@ -32,12 +32,12 @@ use Behat\Gherkin\Node\TableNode as TableNode;
 /**
  * Behat grade overrides for the Classic theme.
  *
- * @package    theme_classic
+ * @package    theme_offcourse
  * @category   test
  * @copyright  2019 Michael Hawkins
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
-class behat_theme_classic_behat_grade extends behat_grade {
+class behat_theme_offcourse_behat_grade extends behat_grade {
 
     /**
      * Navigates to the course gradebook and selects a specified item from the grade navigation tabs.

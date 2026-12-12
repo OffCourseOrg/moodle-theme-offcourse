@@ -17,7 +17,7 @@
 /**
  * Navigation step definition overrides for the Classic theme.
  *
- * @package    theme_classic
+ * @package    theme_offcourse
  * @category   test
  * @copyright  2019 Michael Hawkins
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
@@ -34,12 +34,12 @@ use Behat\Mink\Exception\DriverException as DriverException;
 /**
  * Step definitions and overrides to navigate through the navigation tree nodes in the Classic theme.
  *
- * @package    theme_classic
+ * @package    theme_offcourse
  * @category   test
  * @copyright  2019 Michael Hawkins
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
-class behat_theme_classic_behat_navigation extends behat_navigation {
+class behat_theme_offcourse_behat_navigation extends behat_navigation {
     /**
      * Navigate to an item in a current page administration menu.
      *

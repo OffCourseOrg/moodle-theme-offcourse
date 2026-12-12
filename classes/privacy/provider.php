@@ -15,14 +15,14 @@
 // along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
 
 /**
- * Privacy Subsystem implementation for theme_classic.
+ * Privacy Subsystem implementation for theme_offcourse.
  *
- * @package   theme_classic
+ * @package   theme_offcourse
  * @copyright 2018 Bas Brands
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 
-namespace theme_classic\privacy;
+namespace theme_offcourse\privacy;
 
 defined('MOODLE_INTERNAL') || die();
 

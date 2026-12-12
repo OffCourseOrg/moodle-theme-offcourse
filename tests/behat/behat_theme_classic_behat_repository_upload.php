@@ -17,7 +17,7 @@
 /**
  * Override definitions for the upload repository type for the Classic theme.
  *
- * @package    theme_classic
+ * @package    theme_offcourse
  * @category   test
  * @copyright  2019 Michael Hawkins
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
@@ -32,12 +32,12 @@ use Behat\Mink\Exception\ExpectationException as ExpectationException;
 /**
  * Override step definitions to deal with the upload repository in the Classic theme.
  *
- * @package    theme_classic
+ * @package    theme_offcourse
  * @category   test
  * @copyright  2019 Michael Hawkins
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
-class behat_theme_classic_behat_repository_upload extends behat_repository_upload {
+class behat_theme_offcourse_behat_repository_upload extends behat_repository_upload {
 
     /**
      * Gets the NodeElement for filepicker of filemanager moodleform element.

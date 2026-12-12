@@ -17,7 +17,7 @@
 /**
  * A one column layout for the classic theme.
  *
- * @package   theme_classic
+ * @package   theme_offcourse
  * @copyright 2018 Bas Brands
  * @license   http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
@@ -37,5 +37,5 @@ if (empty($PAGE->layout_options['noactivityheader'])) {
     $templatecontext['headercontent'] = $header->export_for_template($renderer);
 }
 
-echo $OUTPUT->render_from_template('theme_classic/contentonly', $templatecontext);
+echo $OUTPUT->render_from_template('theme_offcourse/contentonly', $templatecontext);
 

@@ -17,7 +17,7 @@
 /**
  * Classic theme callbacks.
  *
- * @package    theme_classic
+ * @package    theme_offcourse
  * @copyright  2018 Bas Brands
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
@@ -31,7 +31,7 @@ defined('MOODLE_INTERNAL') || die();
  * @param theme_config $theme The theme config object.
  * @return string
  */
-function theme_classic_get_main_scss_content($theme) {
+function theme_offcourse_get_main_scss_content($theme) {
     global $CFG;
 
     $scss = '';
@@ -40,7 +40,7 @@ function theme_classic_get_main_scss_content($theme) {
 
     $context = context_system::instance();
     $scss .= file_get_contents($CFG->dirroot . '/theme/classic/scss/classic/pre.scss');
-    if ($filename && ($presetfile = $fs->get_file($context->id, 'theme_classic', 'preset', 0, '/', $filename))) {
+    if ($filename && ($presetfile = $fs->get_file($context->id, 'theme_offcourse', 'preset', 0, '/', $filename))) {
         $scss .= $presetfile->get_content();
     } else {
         // Safety fallback - maybe new installs etc.
@@ -57,7 +57,7 @@ function theme_classic_get_main_scss_content($theme) {
  * @param theme_config $theme The theme config object.
  * @return array
  */
-function theme_classic_get_pre_scss($theme) {
+function theme_offcourse_get_pre_scss($theme) {
     $scss = '';
     $configurable = [
         // Config key => [variableName, ...].
@@ -94,7 +94,7 @@ function theme_classic_get_pre_scss($theme) {
  * @param theme_config $theme The theme config object.
  * @return string
  */
-function theme_classic_get_extra_scss($theme) {
+function theme_offcourse_get_extra_scss($theme) {
     global $CFG;
     $content = '';
 
@@ -129,7 +129,7 @@ function theme_classic_get_extra_scss($theme) {
         $content .= 'body.pagelayout-login #page .login-layout-left::after {';
         // Escape the label for use in a CSS string value: collapse newlines (which would break
         // the CSS string) and escape single quotes and backslashes via addcslashes.
-        $ailabel = preg_replace('/[\r\n]+/', ' ', get_string('aigeneratedimage', 'theme_classic'));
+        $ailabel = preg_replace('/[\r\n]+/', ' ', get_string('aigeneratedimage', 'theme_offcourse'));
         $content .= " content: '" . addcslashes($ailabel, "'\\") . "';";
         $content .= ' position: absolute; bottom: 1rem; right: 1rem;';
         $content .= ' color: $white;';
@@ -157,7 +157,7 @@ function theme_classic_get_extra_scss($theme) {
  *
  * @return string compiled css
  */
-function theme_classic_get_precompiled_css() {
+function theme_offcourse_get_precompiled_css() {
     global $CFG;
     return file_get_contents($CFG->dirroot . '/theme/classic/style/moodle.css');
 }
@@ -174,7 +174,7 @@ function theme_classic_get_precompiled_css() {
  * @param array $options
  * @return bool
  */
-function theme_classic_pluginfile($course, $cm, $context, $filearea, $args, $forcedownload, array $options = array()) {
+function theme_offcourse_pluginfile($course, $cm, $context, $filearea, $args, $forcedownload, array $options = array()) {
     if ($context->contextlevel == CONTEXT_SYSTEM && ($filearea === 'backgroundimage' || $filearea === 'loginbackgroundimage')) {
         $theme = theme_config::load('classic');
         // By default, theme files must be cache-able by both browsers and proxies.

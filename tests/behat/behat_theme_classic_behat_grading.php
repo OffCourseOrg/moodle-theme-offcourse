@@ -21,12 +21,12 @@ require_once(__DIR__ . '/../../../../grade/grading/tests/behat/behat_grading.php
 /**
  * Step definitions related to blocks overrides for the Classic theme.
  *
- * @package    theme_classic
+ * @package    theme_offcourse
  * @category   test
  * @copyright  2021 Mathew May
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
-class behat_theme_classic_behat_grading extends behat_grading {
+class behat_theme_offcourse_behat_grading extends behat_grading {
     /**
      * Goes to the selected advanced grading page. You should be in the course page when this step begins.
      *

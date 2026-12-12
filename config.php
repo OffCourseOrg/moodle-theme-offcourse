@@ -17,7 +17,7 @@
 /**
  * classic config.
  *
- * @package   theme_classic
+ * @package   theme_offcourse
  * @copyright 2018 Bas Brands
  * @license   http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
@@ -167,14 +167,14 @@ $THEME->layouts = [
 $THEME->editor_sheets = [];
 $THEME->parents = ['boost'];
 $THEME->enable_dock = false;
-$THEME->extrascsscallback = 'theme_classic_get_extra_scss';
-$THEME->prescsscallback = 'theme_classic_get_pre_scss';
-$THEME->precompiledcsscallback = 'theme_classic_get_precompiled_css';
+$THEME->extrascsscallback = 'theme_offcourse_get_extra_scss';
+$THEME->prescsscallback = 'theme_offcourse_get_pre_scss';
+$THEME->precompiledcsscallback = 'theme_offcourse_get_precompiled_css';
 $THEME->yuicssmodules = array();
 $THEME->rendererfactory = 'theme_overridden_renderer_factory';
 $THEME->scss = function($theme) {
-    return theme_classic_get_main_scss_content($theme);
+    return theme_offcourse_get_main_scss_content($theme);
 };
 $THEME->usefallback = true;
-$THEME->iconsystem = '\\theme_classic\\output\\icon_system_fontawesome';
+$THEME->iconsystem = '\\theme_offcourse\\output\\icon_system_fontawesome';
 $THEME->haseditswitch = false;

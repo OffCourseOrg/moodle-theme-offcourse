@@ -17,19 +17,19 @@
 /**
  * Overridden fontawesome icons.
  *
- * @package     theme_classic
+ * @package     theme_offcourse
  * @copyright   2019 Moodle
  * @author      Bas Brands <bas@moodle.com>
  * @license     http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
-namespace theme_classic\output;
+namespace theme_offcourse\output;
 
 defined('MOODLE_INTERNAL') || die();
 
 /**
  * Class overriding some of the Moodle default FontAwesome icons.
  *
- * @package    theme_classic
+ * @package    theme_offcourse
  * @copyright  2019 Moodle
  * @author     Bas Brands <bas@moodle.com>
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later

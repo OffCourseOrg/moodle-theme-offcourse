@@ -21,12 +21,12 @@ require_once(__DIR__ . '/../../../../completion/tests/behat/behat_completion.php
 /**
  * Step definitions related to blocks overrides for the Classic theme.
  *
- * @package    theme_classic
+ * @package    theme_offcourse
  * @category   test
  * @copyright  2021 Mathew May
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
-class behat_theme_classic_behat_completion extends behat_completion {
+class behat_theme_offcourse_behat_completion extends behat_completion {
     /**
      * Goes to the current course activity completion report.
      */

@@ -17,7 +17,7 @@
 /**
  * Classic theme.
  *
- * @package    theme_classic
+ * @package    theme_offcourse
  * @copyright  2018 Bas Brands
  * @license    http://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
@@ -27,5 +27,5 @@ defined('MOODLE_INTERNAL') || die();
 
 $plugin->version = 2026042000;
 $plugin->requires = 2026041000;
-$plugin->component = 'theme_classic';
+$plugin->component = 'theme_offcourse';
 $plugin->dependencies = ['theme_boost' => 2026041000];
